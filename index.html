@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica especializada em tratamento humanizado para dependência química, alcoolismo e transtornos mentais. Ambiente acolhedor e equipe especializada.">
+    <title>Nova Infinity ♾️ | Tratamento Humanizado</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/contact-float.js"></script>
+
+    <style>
+        html, body { overflow-x: hidden; scroll-behavior: smooth; }
+        .gallery-item img { transition: transform 0.5s ease; }
+        .gallery-item:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-900">
+
+    <custom-navbar></custom-navbar>
+
+    <section class="relative bg-gradient-to-br from-teal-600 via-teal-700 to-blue-800 text-white py-16 md:py-32 px-6">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="h-full w-full" fill="currentColor" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0 100 C 20 0 50 0 100 100 Z"></path>
+            </svg>
+        </div>
+    
+        <div class="container mx-auto flex flex-col md:flex-row items-center relative z-10">
+            <div class="w-full md:w-3/5 text-center md:text-left mb-12 md:mb-0">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
+                    Recupere Sua <span class="text-teal-200">Qualidade de Vida</span>
+                </h1>
+                <p class="text-lg md:text-xl mb-10 text-teal-50 font-light max-w-xl mx-auto md:mx-0">
+                    Oferecemos tratamento especializado com abordagem humanizada para <b>dependência química</b>, <b>alcoolismo</b> e <b>transtornos mentais</b> na Nova Infinity.
+                </p>
+                <a href="https://wa.me/5511910085770?text=Olá,+gostaria+de+saber+mais+sobre+a+comunidade+Nova+Infinity+♾️" target="_blank" class="bg-white text-teal-700 hover:bg-teal-50 hover:scale-105 transform font-bold py-4 px-10 rounded-full shadow-2xl transition duration-300 inline-flex items-center group">
+                    Converse agora com nossa equipe
+                    <i data-feather="arrow-right" class="ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <p class="mt-6 text-sm text-teal-100 opacity-80 flex items-center justify-center md:justify-start">
+                    <i data-feather="shield" class="w-4 h-4 mr-2"></i> Atendimento 24h • Sigilo Absoluto
+                </p>
+            </div>
+            <div class="w-full md:w-2/5 flex justify-center">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20 w-full max-w-md">
+                    <img src="/src/foto 1.png" alt="Ambiente da clínica" class="w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nossa Abordagem</h2>
+                <div class="w-24 h-1 bg-teal-500 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <p class="text-lg text-gray-700 mb-6 text-center md:text-left">
+                        Somos uma instituição especializada no tratamento humanizado, oferecendo cuidado integral e apoio contínuo às famílias.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="bg-teal-50 border-l-4 border-teal-500 p-5 rounded-r-lg">
+                            <p class="text-gray-800"><strong>Missão:</strong> Tratamento ético, acolhedor e digno.</p>
+                        </div>
+                        <div class="bg-blue-50 border-l-4 border-blue-500 p-5 rounded-r-lg">
+                            <p class="text-gray-800"><strong>Visão:</strong> Ser referência em recuperação e qualidade de vida.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-teal-500 text-center">
+                        <i data-feather="heart" class="text-teal-500 mx-auto mb-4"></i>
+                        <h3 class="font-bold mb-2">Humanização</h3>
+                        <p class="text-sm text-gray-600">Respeito e empatia em cada detalhe.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-blue-500 text-center">
+                        <i data-feather="users" class="text-blue-500 mx-auto mb-4"></i>
+                        <h3 class="font-bold mb-2">Apoio Familiar</h3>
+                        <p class="text-sm text-gray-600">Suporte completo para a família.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-100 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nossos Tratamentos</h2>
+                <div class="w-24 h-1 bg-teal-500 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="h-40 bg-teal-600 flex items-center justify-center text-white">
+                        <i data-feather="activity" class="w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Dependência Química</h3>
+                        <p class="text-gray-600 mb-6">Programa personalizado com acompanhamento multidisciplinar.</p>
+                        <a href="#contact" class="text-teal-600 font-bold inline-flex items-center hover:underline">Saiba mais <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="h-40 bg-blue-600 flex items-center justify-center text-white">
+                        <i data-feather="droplet" class="w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Alcoolismo</h3>
+                        <p class="text-gray-600 mb-6">Estratégias especializadas para a manutenção da sobriedade.</p>
+                        <a href="#contact" class="text-blue-600 font-bold inline-flex items-center hover:underline">Saiba mais <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="h-40 bg-green-600 flex items-center justify-center text-white">
+                        <i data-feather="brain" class="w-16 h-16"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3">Transtornos Mentais</h3>
+                        <p class="text-gray-600 mb-6">Foco total na qualidade de vida, autonomia e bem-estar.</p>
+                        <a href="#contact" class="text-green-600 font-bold inline-flex items-center hover:underline">Saiba mais <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Galeria</h2>
+                <div class="w-24 h-1 bg-teal-500 mx-auto"></div>
+                <p class="text-gray-600 mt-4">CONHEÇA NOSSA ESTRUTURA PENSADA PARA O SEU CONFORTO.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="gallery-item rounded-xl overflow-hidden shadow-md h-48"><img src="http://static.photos/nature/400x300/1" class="w-full h-full object-cover" alt="Foto"></div>
+                <div class="gallery-item rounded-xl overflow-hidden shadow-md h-48"><img src="http://static.photos/nature/400x300/2" class="w-full h-full object-cover" alt="Foto"></div>
+                <div class="gallery-item rounded-xl overflow-hidden shadow-md h-48"><img src="http://static.photos/nature/400x300/3" class="w-full h-full object-cover" alt="Foto"></div>
+                <div class="gallery-item rounded-xl overflow-hidden shadow-md h-48"><img src="http://static.photos/nature/400x300/4" class="w-full h-full object-cover" alt="Foto"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 container mx-auto px-6">
+        <div class="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl">
+            <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/SEU_VIDEO_AQUI" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold mb-6">VENHA NOS VISITAR</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-center md:justify-start">
+                            <i data-feather="map-pin" class="text-teal-500 mr-3"></i>
+                            <p>R. JOSÉ FERRANTE, 243 - RIBEIRÃO PIRES - SP</p>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <i data-feather="phone" class="text-teal-500 mr-3"></i>
+                            <p>(11) 91008-5770</p>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/?q=R.+José+Ferrante,+243+-+São+Caetaninho,+Ribeirão+Pires+-+SP" target="_blank" class="mt-8 inline-flex items-center bg-teal-600 text-white px-8 py-3 rounded-full font-bold hover:bg-teal-700 transition">
+                        <i data-feather="map" class="mr-2"></i> Abrir no Google Maps
+                    </a>
+                </div>
+                <div class="h-96 rounded-2xl overflow-hidden shadow-xl border">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3653.5464413879376!2d-46.42202552466594!3d-23.692172678710197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6c42b285e18f%3A0xff40e55df94058e9!2sR.%20Jos%C3%A9%20Ferrante%2C%20243%20-%20S%C3%A3o%20Caetaninho%2C%20Ribeir%C3%A3o%20Pires%20-%20SP%2C%2009404-200!5e0!3m2!1spt-BR!2sbr!4v1767915910493!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-900 text-white px-6">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Entre em Contato</h2>
+                <p class="text-gray-400 text-lg">Conte-nos seu caso brevemente ou tire suas dúvidas.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <form class="space-y-4">
+                    <input type="text" placeholder="Seu nome" class="w-full p-4 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 outline-none" required>
+                    <input type="tel" placeholder="Seu WhatsApp" class="w-full p-4 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 outline-none" required>
+                    <textarea placeholder="Como podemos ajudar?" rows="4" class="w-full p-4 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 outline-none" required></textarea>
+                    <button class="w-full bg-teal-600 hover:bg-teal-700 py-4 rounded-lg font-bold transition">Enviar Mensagem</button>
+                </form>
+                <div class="flex flex-col justify-center space-y-8">
+                    <div class="flex items-center">
+                        <div class="bg-teal-600/20 p-4 rounded-full mr-4 text-teal-500"><i data-feather="message-circle"></i></div>
+                        <div>
+                            <h4 class="font-bold">Agende S Visita</h4>
+                            <p class="text-gray-400">(11) 91008-5770</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="bg-teal-600/20 p-4 rounded-full mr-4 text-teal-500"><i data-feather="mail"></i></div>
+                        <div>
+                            <h4 class="font-bold">E-mail</h4>
+                            <p class="text-gray-400">contato@novainfinity.com.br</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-contact-float></custom-contact-float>
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
